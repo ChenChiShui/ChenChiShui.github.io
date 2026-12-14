@@ -4,13 +4,31 @@
 
   <url>
     <loc>https://blog.chencs.online/categories/</loc>
-    <lastmod>2025-12-14T19:33:19+08:00</lastmod>
+    <lastmod>2026-12-14T23:29:00+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://blog.chencs.online/posts/</loc>
-    <lastmod>2025-12-14T19:33:19+08:00</lastmod>
+    <lastmod>2026-12-14T23:29:00+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://blog.chencs.online/</loc>
+    <lastmod>2026-12-14T23:29:00+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://blog.chencs.online/posts/one-year-later/</loc>
+    <lastmod>2026-12-14T23:29:00+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://blog.chencs.online/categories/%E6%9D%82%E8%B0%88/</loc>
+    <lastmod>2026-12-14T23:29:00+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -45,12 +63,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://blog.chencs.online/</loc>
-    <lastmod>2025-12-14T19:33:19+08:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://blog.chencs.online/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</loc>
     <lastmod>2025-12-14T19:33:19+08:00</lastmod>
     <changefreq>daily</changefreq>
@@ -76,12 +88,6 @@
   </url>
   <url>
     <loc>https://blog.chencs.online/posts/graduate_application_experience/</loc>
-    <lastmod>2025-10-08T22:27:38+08:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://blog.chencs.online/categories/%E6%9D%82%E8%B0%88/</loc>
     <lastmod>2025-10-08T22:27:38+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>

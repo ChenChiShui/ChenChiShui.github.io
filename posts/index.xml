@@ -9,12 +9,22 @@
     <managingEditor>walter.chen.bj@gmail.com (陈驰水)</managingEditor>
     <webMaster>walter.chen.bj@gmail.com (陈驰水)</webMaster>
     <copyright>© 2026 陈驰水</copyright>
-    <lastBuildDate>Sun, 14 Dec 2025 19:33:19 +0800</lastBuildDate><atom:link href="https://blog.chencs.online/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 14 Dec 2026 23:29:00 +0800</lastBuildDate><atom:link href="https://blog.chencs.online/posts/index.xml" rel="self" type="application/rss+xml" />
     <follow_challenge>
       <feedId>your-rss-feed</feedId>
       <userId>your-rss-user</userId>
     </follow_challenge>
     
+    
+    <item>
+      <title>好久不见，给博客加了个学术主页</title>
+      <link>https://blog.chencs.online/posts/one-year-later/</link>
+      <pubDate>Mon, 14 Dec 2026 23:29:00 +0800</pubDate>
+      <author>walter.chen.bj@gmail.com (陈驰水)</author>
+      <guid>https://blog.chencs.online/posts/one-year-later/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>PyTorch手搓网络结构</title>
